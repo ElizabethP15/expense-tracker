@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Prisma
+prisma/migrations/dev/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
